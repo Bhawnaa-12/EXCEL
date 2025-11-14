@@ -1,12 +1,4 @@
-Skip to content
-Chat history
 
-You said:
-Book2.xlsx
-Spreadsheet
-PREPARE A README FOR EXCEL
-ChatGPT said:
-Here is a clean, ready-to-use README.md for your Excel file (Book2.xlsx), written in Markdown:
 
 📊 Excel Dataset – Documentation
 This repository contains an Excel workbook (Book2.xlsx) that includes multiple sheets. The primary sheet (Sheet1) contains an insurance dataset commonly used for data analysis and machine-learning practice.
